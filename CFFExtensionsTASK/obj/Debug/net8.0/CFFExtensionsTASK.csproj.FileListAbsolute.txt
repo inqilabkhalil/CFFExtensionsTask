@@ -1,0 +1,14 @@
+/Users/inqilab/Desktop/CFFExtensionsTASK/CFFExtensionsTASK/obj/Debug/net8.0/CFFExtensionsTASK.GeneratedMSBuildEditorConfig.editorconfig
+/Users/inqilab/Desktop/CFFExtensionsTASK/CFFExtensionsTASK/obj/Debug/net8.0/CFFExtensionsTASK.AssemblyInfoInputs.cache
+/Users/inqilab/Desktop/CFFExtensionsTASK/CFFExtensionsTASK/obj/Debug/net8.0/CFFExtensionsTASK.AssemblyInfo.cs
+/Users/inqilab/Desktop/CFFExtensionsTASK/CFFExtensionsTASK/obj/Debug/net8.0/CFFExtensionsTASK.csproj.CoreCompileInputs.cache
+/Users/inqilab/Desktop/CFFExtensionsTASK/CFFExtensionsTASK/bin/Debug/net8.0/CFFExtensionsTASK
+/Users/inqilab/Desktop/CFFExtensionsTASK/CFFExtensionsTASK/bin/Debug/net8.0/CFFExtensionsTASK.deps.json
+/Users/inqilab/Desktop/CFFExtensionsTASK/CFFExtensionsTASK/bin/Debug/net8.0/CFFExtensionsTASK.runtimeconfig.json
+/Users/inqilab/Desktop/CFFExtensionsTASK/CFFExtensionsTASK/bin/Debug/net8.0/CFFExtensionsTASK.dll
+/Users/inqilab/Desktop/CFFExtensionsTASK/CFFExtensionsTASK/bin/Debug/net8.0/CFFExtensionsTASK.pdb
+/Users/inqilab/Desktop/CFFExtensionsTASK/CFFExtensionsTASK/obj/Debug/net8.0/CFFExtensionsTASK.dll
+/Users/inqilab/Desktop/CFFExtensionsTASK/CFFExtensionsTASK/obj/Debug/net8.0/refint/CFFExtensionsTASK.dll
+/Users/inqilab/Desktop/CFFExtensionsTASK/CFFExtensionsTASK/obj/Debug/net8.0/CFFExtensionsTASK.pdb
+/Users/inqilab/Desktop/CFFExtensionsTASK/CFFExtensionsTASK/obj/Debug/net8.0/CFFExtensionsTASK.genruntimeconfig.cache
+/Users/inqilab/Desktop/CFFExtensionsTASK/CFFExtensionsTASK/obj/Debug/net8.0/ref/CFFExtensionsTASK.dll
